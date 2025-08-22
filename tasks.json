@@ -1,0 +1,26 @@
+[
+    {
+        "title": "getting groceries",
+        "done": true,
+        "due_date": null,
+        "priority": "Medium"
+    },
+    {
+        "title": "going for walk",
+        "done": true,
+        "due_date": "2025-08-22",
+        "priority": "high"
+    },
+    {
+        "title": "going for a walk",
+        "done": false,
+        "due_date": null,
+        "priority": "Medium"
+    },
+    {
+        "title": "playing football",
+        "done": false,
+        "due_date": "4",
+        "priority": "low"
+    }
+]
